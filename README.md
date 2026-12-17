@@ -1,27 +1,37 @@
-👋 Hi, I'm Princi Ambaliya!
 
-🎓 TYBCA Student
-💻 Aspiring Web Developer
+# 👋 Hi, I'm Princi Ambaliya!
 
-🌟 About Me
-🎓 Currently pursuing TYBCA.
-💻 Passionate about Web Development.
-🌱 Learning new technologies and improving my coding skills.
-🚀 Interested in creating creative and responsive websites.
+🎓 TYBCA Student | 💻 Aspiring Web Developer
 
-🛠️ Skills & Technologies
-HTML
-CSS
-JavaScript
-Python
-MySQL
-php
+## 🌟 About Me
+- 🎓 Currently pursuing TYBCA.
+- 💻 Passionate about Web Development.
+- 🌱 Learning new technologies and improving my coding skills.
+- 🚀 Interested in creating creative and responsive websites.
 
-🎯 Career Goal
-To become a professional Web Developer and build innovative, user-friendly web applications.
+## 🛠️ Skills & Technologies
+- 🌐 HTML
+- 🎨 CSS
+- ⚡ JavaScript
+- 🐍 Python
+- 🗄️ MySQL
 
-📫 Connect With Me
-GitHub: [Your GitHub Profile Link]
+## 🎯 Career Goal
+To become a professional Web Developer and build innovative, responsive, and user-friendly web applications.
 
-✨ "Code. Learn. Build. Repeat."
+## 📚 Currently Learning
+- Frontend Development
+- Backend Development
+- Database Management
 
+## 💡 Interests
+- Web Designing
+- Coding
+- Building Projects
+- Learning New Technologies
+
+## 🤝 Connect With Me
+- GitHub: [Princi Ambaliya](https://github.com/)
+
+---
+### ✨ "Code. Learn. Build. Repeat."
