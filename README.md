@@ -1,16 +1,26 @@
-## Hi there 👋
+👋 Hi, I'm Princi Ambaliya!
 
-<!--
-**2410010125princi-coder/2410010125princi-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 TYBCA Student
+💻 Aspiring Web Developer
 
-Here are some ideas to get you started:
+🌟 About Me
+🎓 Currently pursuing TYBCA.
+💻 Passionate about Web Development.
+🌱 Learning new technologies and improving my coding skills.
+🚀 Interested in creating creative and responsive websites.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Skills & Technologies
+HTML
+CSS
+JavaScript
+Python
+MySQL
+php
+
+🎯 Career Goal
+To become a professional Web Developer and build innovative, user-friendly web applications.
+
+📫 Connect With Me
+GitHub: [Your GitHub Profile Link]
+
+✨ "Code. Learn. Build. Repeat."
